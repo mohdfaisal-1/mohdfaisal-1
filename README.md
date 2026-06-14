@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Mohd Faisal 👋
 
-<!--
-**mohdfaisal-1/mohdfaisal-1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Student
 
-Here are some ideas to get you started:
+💻 Learning Full Stack Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📱 Android Developer (Java & Kotlin)
+
+🌱 Currently learning DSA in Java
+
+## Tech Stack
+
+- Java
+- Python
+- Kotlin
+- Android
+- Jetpack Compose
+- HTML
+- CSS
+- MySQL
+- Git & GitHub
+
+## Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/mohd-faisal-8755952a6
+- Resume: (https://drive.google.com/file/d/1P2PkXPSdGndeHzgdDvBxDTDBhx_Q1MyS/view?usp=drivesdk)
+
+
+## GitHub Stats
+
+![Stats](https://github-readme-stats.vercel.app/api?username=mohdfaisal-1&show_icons=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mohdfaisal-1&layout=compact)
