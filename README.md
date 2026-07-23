@@ -1,23 +1,26 @@
 # Hi, I'm Mohd Faisal 👋
 
-🎓 B.Tech CSE Student
-
-💻 Learning Full Stack Development
+🎓 B.Tech CSE Graduate
 
 📱 Android Developer (Java & Kotlin)
 
-🌱 Currently learning DSA in Java
+🎨 UI/UX Designiner
+
+🌱 Well knowledged about DSA, OOP, API, Software development lifecycle
 
 ## Tech Stack
 
 - Java
 - Python
 - Kotlin
+- C#
 - Android
 - Jetpack Compose
+- .NET
 - HTML
 - CSS
-- MySQL
+- SQL
+- Figma
 - Git & GitHub
 
 ## Connect with Me
