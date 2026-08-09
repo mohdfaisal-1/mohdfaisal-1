@@ -2,7 +2,11 @@
 
 🎓 B.Tech CSE Graduate
 
+📱 Software Developer
+
 📱 Android Developer (Java & Kotlin)
+
+📱 Full-stack web Developer
 
 🎨 UI/UX Designiner
 
@@ -19,14 +23,16 @@
 - .NET
 - HTML
 - CSS
+- React
 - SQL
 - Figma
 - Git & GitHub
 
 ## Connect with Me
 
-- LinkedIn: https://www.linkedin.com/in/mohd-faisal-8755952a6
-- Resume: (https://drive.google.com/file/d/1P2PkXPSdGndeHzgdDvBxDTDBhx_Q1MyS/view?usp=drivesdk)
+- LinkedIn: [https://www.linkedin.com/in/mohd-faisal-8755952a6]
+- Resume: [https://drive.google.com/file/d/1P2PkXPSdGndeHzgdDvBxDTDBhx_Q1MyS/view?usp=drivesdk]
+- Portfolio: [https://portfolio-mohdfaisal.vercel.app/]
 
 
 ## GitHub Stats
