@@ -14,12 +14,12 @@
 
 ## Tech Stack
 
-**Languages:** Java, Python, Kotlin, JavaScript, SQL, C#
-**Web:** React.js, FastAPI, Flask, REST APIs, .NET
-**Android:** Jetpack Compose, MVVM, Firebase, Retrofit, Room, Coroutines & Flow
-**AIML/GenAI:** LLM Integration (LLAMA API), Prompt Engineering, Machine Learning Fundamentals
-**Design:** Figma, Material Design, Wireframing, Prototyping
-**Tools:** Git, GitHub, Docker, Render, Vercel
+- **Languages:** Java, Python, Kotlin, JavaScript, SQL, C#
+- **Web:** React.js, FastAPI, Flask, REST APIs, .NET
+- **Android:** Jetpack Compose, MVVM, Firebase, Retrofit, Room, Coroutines & Flow
+- **AIML/GenAI:** LLM Integration (LLAMA API), Prompt Engineering, Machine Learning Fundamentals
+- **Design:** Figma, Material Design, Wireframing, Prototyping
+- **Tools:** Git, GitHub, Docker, Render, Vercel
 
 ## Connect with Me
 
